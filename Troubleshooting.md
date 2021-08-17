@@ -1,0 +1,27 @@
+### Intermediate images are too dim
+
+* Run `ExposureTest.m` to determine the optimum exposure time
+
+* Adjust source brightness by bringing the source closer to the camera
+
+### Intermediate images are over exposed
+
+* Run `ExposureTest.m` to determine the optimum exposure time
+
+* Adjust source brightness by moving the source away from the camera
+
+### ELL14 at position zero is wrong
+
+* Place a polarizer in front of the source, level with what you want to be considered zero and run either `Calibrate.m` or `AlignUV.m`.  Both scripts output the correct offset for the ELL14 motor.  When the script finishes running, re-initialize the instrument, changing the home variable to the position given by the script.  Use copy and paste.
+
+### Image capture takes forever
+
+The camera object must be started before it can take a measurement.  When capturing an image with `UV_Data.m`, the camera, if it is not already started, will start itself, take an image, and then stop itself.  The start function takes a significant amount of time to complete, more than the actual image capture in most cases.
+
+For applications where the camera settings do not change, it is wisest to manually start the camera at the beginning of the script using `start(vid)` so that the image capture function can skip the start and stop phase of taking data.  To stop the camera, use the command `stop(vid)` when done taking data.
+
+Keep in mind that the camera object settings cannot be changed once started.  This shouldn’t be a problem for most applications unless running the script `ExposureTest.m`.  Starting the camera object won’t speed up the script, there are no known ways to fix this problem as of 8/16/2021
+
+### MATLAB says it can’t access the same port/object that it is already accessing
+
+Usually this error appears when re-initializing and is because the instrument motor or camera wasn’t cleared.  Clearing the workspace and tools aren’t enough, the most efficient way to fix this error is to just restart MATLAB.  
