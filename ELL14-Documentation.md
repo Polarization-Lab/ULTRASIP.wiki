@@ -31,5 +31,37 @@ To convert to two’s compliment, subtract F by each digit and add one.  Or more
 For example, 00004600 becomes FFFFB9FF + 1 or FFFFBA00
 
 ### Essential ELL14 Commands
-* Move Absolute (ma) -> Move the ELL14 to the specified angle relative to the home position
-* 
+
+* Set Parameters
+   * Set Jog (sj) -> Change jog step size
+   * Set Offset (so) -> Change the ELL14 offset or home to specified angle
+   * Set Velocity (sv) -> Change rotation speed.  Speed is read as percent of maximum speed in hex
+
+* Change position
+   * Move Absolute (ma) -> Move the ELL14 to the specified angle relative to the home position
+   * Move Home (ho) -> Move the ELL14 to the home position, set byte 4 to 0 for CW or 1 for CCW
+   * Jog (fw or bw) -> Change motor position determined by set jog (sj)
+
+* Request Status (use `query()` instead of `fprintf()`)
+   * Get Position (gp) -> get position at specified address, ex: 0gp
+   * Get Offset (go) -> get offset at specified address, ex: 0go
+
+### Communicating with MATLAB: fprintf vs query
+
+Two functions are helpful for sending commands to the ELL14 after connecting to the device using the COM port, `fprintf()` and `query()`
+
+`fprintf()` is useful when sending position commands and for setting parameters.  To use `fprintf()`, structure the inputs like so:
+
+`fprintf(ELL14, “%s”, command info)`
+
+`query()` is similar to `fprintf()` but can receive information from the specified device.  `query()` is useful when receiving information from the ELL14.  Structure commands like so:
+
+`query(ELL14, “%s”, command info)`
+
+It is also possible to assign device output to a variable by doing the following:
+
+`var = query(ELL14, “%s”, command info)`
+
+### ELL14 Communications Protocol Manual
+
+For more information on communicating with the ELL14, see the [ThorLabs ELLx Communications Protocol](https://www.thorlabs.com/Software/Elliptec/Communications_Protocol/ELLx%20modules%20protocol%20manual.pdf)
