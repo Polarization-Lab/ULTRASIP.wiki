@@ -12,7 +12,7 @@
 
 ### ELL14 at position zero is wrong
 
-* Place a polarizer in front of the source, level with what you want to be considered zero and run either `Calibrate.m` or `AlignUV.m`.  Both scripts output the correct offset for the ELL14 motor.  When the script finishes running, re-initialize the instrument, changing the home variable to the position given by the script.  Use copy and paste.
+Place a polarizer in front of the source, level with what you want to be considered zero and run either `Calibrate.m` or `AlignUV.m`.  Both scripts output the correct offset for the ELL14 motor.  When the script finishes running, re-initialize the instrument, changing the home variable to the position given by the script.  Use copy and paste.
 
 ### Image capture takes forever
 
