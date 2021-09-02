@@ -1,18 +1,22 @@
 ### Intermediate images are too dim
 
-* Run `ExposureTest.m` to determine the optimum exposure time
+There are two possible solutions to this problem:
 
-* Adjust source brightness by bringing the source closer to the camera
+* Run `ExposureTest.m` to determine the optimum exposure time.
+
+* Adjust source brightness by bringing the source closer to the camera or increasing power.
 
 ### Intermediate images are over exposed
 
-* Run `ExposureTest.m` to determine the optimum exposure time
+* Run `ExposureTest.m` to determine the optimum exposure time.
 
-* Adjust source brightness by moving the source away from the camera
+* Adjust source brightness by moving the source away from the camera or decreasing power.
 
-### ELL14 at position zero is wrong
+* If all else fails, adding a neutral density filter to the instrument will reduce the amount of light in the system which should help prevent over exposed images.
 
-Place a polarizer in front of the source, level with what you want to be considered zero and run either `Calibrate.m` or `AlignUV.m`.  Both scripts output the correct offset for the ELL14 motor.  When the script finishes running, re-initialize the instrument, changing the home variable to the position given by the script.  Use copy and paste.
+### ELL14 is not aligned properly
+
+Place a polarizer in front of the source, level with what you want to be considered zero and run either `Calibrate.m` or `AlignUV.m`.  Both scripts output the correct offset for the ELL14 motor.  When the script finishes running, change the "home" variable to the position given by the script and run `ELL14Connect(comPort, home)`.  Use copy and paste to avoid errors.
 
 ### Image capture takes forever
 
@@ -24,4 +28,4 @@ Keep in mind that the camera object settings cannot be changed once started.  Th
 
 ### MATLAB says it can’t access the same port/object that it is already accessing
 
-Usually this error appears when re-initializing and is because the instrument motor or camera wasn’t cleared.  Clearing the workspace and tools aren’t enough, the most efficient way to fix this error is to just restart MATLAB.  
+Usually this error appears when re-initializing and is because the instrument motor or camera wasn’t cleared.  The most efficient way to fix this error is to just restart MATLAB.  
