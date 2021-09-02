@@ -1,12 +1,12 @@
-### The camera is making a really annoying high pitched sound
+### The camera is making a high pitched sound
 
-Turn the camera off immediately and let it sit for a bit, this sound means it is overheating.  This also means that the fan was not enabled and needs to manually be enabled in MATLAB.  There should be code to do this in `initializeUV.m` but if not, add the following:
+Turn the camera off immediately and let it sit for a bit, this sound means it is overheating.  When the ImagEM camera is turned on, the fan will initially be running but will turn off as soon as a measurement is taken unless the fan is manually enabled in the code.  To enable the camera fan, use the following:
 
 `src.SensorCoolingFan = ‘on’`
 
 It is also recommended to use if statements to check if the camera fan is on before every image acquisition:
 
-`if src.SensorCoolingFan ~= ’on’`
+`if src.SensorCoolingFan ~= 'on’`
 
 `     src.SensorCoolingFan = ‘on’`
 
@@ -14,7 +14,7 @@ It is also recommended to use if statements to check if the camera fan is on bef
 
 If the fan was on the entire time given by the fan indicator on the camera, then an addition cooling method is needed.
 
-### I think my light source is flickering
+### Flickering light source when there shouldn't be one
 
 Run `Record.m`.  This script plots the average camera counts versus the elapsed time.  A temporally consistent source will have a relatively flat plot.  It may fluctuate between +/- 2000 counts due to the inherent noise of the camera.
 
@@ -32,6 +32,6 @@ Retake the measurement and see if the same DoLP appears.  If not, then:
 
 * The light source could be temporally non uniform.  If this is a problem, run `Record.m` to investigate further.
 
-* The ELL14 motor could have gotten stuck on something and didn’t get to the position it needed to get to.  This issue is usually very obvious given the sound it makes.
+* The ELL14 motor could have gotten stuck on something and didn’t get to the position it needed to get to.  When this is the problem, an unusual sound will come from the motor.
 
-Finally, the ELL14 motor and the camera may be moving and taking a picture at the same time, resulting in unreliable flux images.  At the time of writing this (8/20/2020), it is unclear if this issue is the cause of the issue and more research into the ELL14 is necessary.  But if all else fails, make MATLAB pause for one to two seconds between calling `Move_motor.m` and `UV_Data.m`.  Although it is unclear if this is what is causing the error, putting a pause has shown significant improvement in data quality.
+* Try adding a one to two second pause between moving the motor and capturing an image.  Although the reason why this works is not yet understood, doing so greatly improves data quality.
