@@ -1,0 +1,7 @@
+### Aligning the Polarizer
+
+The polarizer in the ELL14 is not guaranteed to be perfected level with our definition of zero degrees.  As a result, an offset must be added to the ELL14 motor.  However, due to the nature of the problem, alignment has to be done in a lab setting with a source of linearly polarized light aligned with where "zero" is.  `AlignUV.m` and `Calibrate.m` then find the angular offset needed to properly align the ELL14.  They each use a different method:
+
+* `AlignUV.m` takes n number of stokes images, processes said images, calculates the AoLP of the 100% linearly polarized incident light, and finds the mean.  By knowing the AoLP, the code then knows how far off the reference home is for the ELL14 and adjusts by that amount.  Best practice is to perform more than five measurements, totaling 20 images and five AoLP calculations.  Note that this code changes the home position of the ELL14 automatically.
+
+* `Calibrate.m` is a recursive algorithm that takes images at varying degrees with a step of delD from D_min to D_max.  It then finds the maximum of that dataset and then repeats with a new D_min = max - delD, D_max = max + delD, and delD = delD / 10 until delD is below the angular resolution of the ELL14.  Best practice is to scan from -90 to 90 degrees with an initial delD of 10 degrees.  For visual inspection, the code also plots the camera counts versus ELL14 angle relative to the current reference, see below:
