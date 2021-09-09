@@ -1,5 +1,3 @@
-### Aligning the Polarizer in the ELL14
-
 ### Calibration and Lab Setting Assumptions
 
 When calibrating ULTRASIP in a lab setting, we make a number of assumptions:
@@ -9,6 +7,8 @@ When calibrating ULTRASIP in a lab setting, we make a number of assumptions:
 * For some applications, it is assumed that the source is monochromatic (390 nm)
 
 These assumptions are important because they allow for the average of the image to be taken across the entire field of view, something that every calibration script relies on.
+
+### Aligning the Polarizer in the ELL14
 
 The polarizer in the ELL14 is not guaranteed to be perfected level with our definition of zero degrees.  As a result, an offset must be added to the ELL14 motor.  However, due to the nature of the problem, alignment has to be done in a laboratory setting with a source of linearly polarized light aligned with the desired reference zero.  `AlignUV.m` and `Calibrate.m` then find the angular offset needed to properly align the ELL14.  They each use a different method:
 
