@@ -14,7 +14,7 @@ From the corrected intermediate images, the first three Stoke’s Parameters can
 These calculations are done for every pixel, yielding three Stokes images:
 
 <p align="center">
-<img src="https://github.com/Polarization-Lab/ULTRASIP/blob/main/wiki_images/Stokes1.JPG" width=500>
+<img src="https://github.com/Polarization-Lab/ULTRASIP/blob/main/wiki_images/Stokes1.jpg" width=500>
 
 ULTRASIP is not able to measure the flux of circular polarization so S3 remains unknown. However, sometimes analyzing the Stokes parameters is more intuitive when these parameters are normalized:
 * s0 = 1
