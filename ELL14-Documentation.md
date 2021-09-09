@@ -26,9 +26,9 @@ For position information, byte 4 is to be 8 characters long.  See following sect
 
 Move commands are read as “number of motor pulses” in hex.  To convert degrees to motor pulses, simply multiply the desired angle by 398.22222222 and round.  Pad with zeros for positive numbers until 8 characters long.
 
-### A Note on Negatives
+### A Note on Negative Positions
 
-The ELL14 is capable of reading negative positions and encodes a negative code as the two’s compliment of that code but positive.  For example: 0004600 becomes FFFFBA00.
+The ELL14 is capable of reading negative positions and encodes negative parameters as the two’s compliment of the respective hex positive hex code.  For example: 0004600 (90 degrees) becomes FFFFBA00 (-90 degrees).
 
 To convert to two’s compliment, subtract F by each digit and add one.  Or more simply, flip each digit across this line and add one:
 
