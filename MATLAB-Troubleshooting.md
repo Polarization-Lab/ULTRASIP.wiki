@@ -22,7 +22,7 @@ Place a polarizer in front of the source, level with what you want to be conside
 
 Example of misaligned (left) versus aligned (right) using `Calibrate.m`:
 <p align="center">
-<img src="https://github.com/Polarization-Lab/ULTRASIP/blob/main/wiki_images/Calibrate%20example.PNG" width=525> <img src="https://github.com/Polarization-Lab/ULTRASIP/blob/main/wiki_images/Calibrate%20Example%20Aligned.PNG" width=500>
+<img src="https://github.com/Polarization-Lab/ULTRASIP/blob/main/wiki_images/Calibrate%20example.PNG" width=500> <img src="https://github.com/Polarization-Lab/ULTRASIP/blob/main/wiki_images/Calibrate%20Example%20Aligned.PNG" width=500>
 
 ### Image capture takes a significant amount of time
 
