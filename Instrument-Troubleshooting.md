@@ -17,6 +17,8 @@ If the fan was on the entire time given by the fan indicator on the camera, then
 ### Flickering light source when there shouldn't be one
 
 Run `Record.m`.  This script plots the average camera counts versus the elapsed time.  A temporally consistent source will have a relatively flat plot.  It may fluctuate between +/- 2000 counts due to the inherent noise of the camera.
+<p align="center">
+<img src="https://github.com/Polarization-Lab/ULTRASIP/blob/main/wiki_images/Record%20example%2C%20flickering%20source.PNG" width=750>
 
 Try changing the batteries or the bulb, if neither work, try a different source.
 
