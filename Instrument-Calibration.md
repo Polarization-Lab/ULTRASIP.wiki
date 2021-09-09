@@ -16,8 +16,8 @@ The ImagEM13 camera does not automatically set the proper exposure time for imag
 
 Also note that the curve will take a different shape depending on the specular distribution of the source.  A narrowband source (left) versus a broadband source (right):
 <p align="center">
-<img src="https://github.com/Polarization-Lab/ULTRASIP/blob/main/wiki_images/ExposureTest%20Narrowband%20Source.PNG" width=450><img src="https://github.com/Polarization-Lab/ULTRASIP/blob/main/wiki_images/ExposureTest%20Broadband%20Source.PNG" width=400>
+<img src="https://github.com/Polarization-Lab/ULTRASIP/blob/main/wiki_images/ExposureTest%20Narrowband%20Source.PNG" width=400><img src="https://github.com/Polarization-Lab/ULTRASIP/blob/main/wiki_images/ExposureTest%20Broadband%20Source.PNG" width=400>
 
-To ensure quality data, the average counts when the polarizers are parallel and crossed must be in the linear region of the appropriate graph.
+To ensure that the data follows our assumptions, the average counts for any ELL14 position must be in the linear region of the appropriate graph.
 
 Since the exposure is constantly changing in this script, the camera is started and stopped every time data is taken, meaning this process is quite lengthy.  In the future, this process will be streamlined and modified to work in sunlight and non-uniform sources.
