@@ -14,12 +14,9 @@ Although `AlignUV.m` is faster and more immune to noise than `Calibrate.m`, `Cal
 
 The ImagEM13 camera does not automatically set the proper exposure time for images and therefore has to be set manually.  For the time being, this is done in a laboratory environment with 100% linearly polarized light.  `ExposureTime.m` takes images with varying exposure times with the ELL14 at 0 degrees, averages over the whole FOV and plots the average counts versus exposure time.  In addition, the script repeats this process with the ELL14 rotated 90 degrees.  One thing to note is that the data at 90 degrees should be perfectly linear with a shallow slope compared to the data for 0 degrees if the ELL14 is properly aligned.
 
-Also note that the curve will take a different shape depending on the specular distribution of the source.  A narrowband source (top) versus a broadband source (bottom):
+Also note that the curve will take a different shape depending on the specular distribution of the source.  A narrowband source (left) versus a broadband source (right):
 <p align="center">
-<img src="https://github.com/Polarization-Lab/ULTRASIP/blob/main/wiki_images/ExposureTest%20Narrowband%20Source.PNG" width=400>
-
-<p align="center">
-<img src="https://github.com/Polarization-Lab/ULTRASIP/blob/main/wiki_images/ExposureTest%20Broadband%20Source.PNG" width=400>
+<img src="https://github.com/Polarization-Lab/ULTRASIP/blob/main/wiki_images/ExposureTest%20Narrowband%20Source.PNG" width=450><img src="https://github.com/Polarization-Lab/ULTRASIP/blob/main/wiki_images/ExposureTest%20Broadband%20Source.PNG" width=400>
 
 To ensure quality data, the average counts when the polarizers are parallel and crossed must be in the linear region of the appropriate graph.
 
