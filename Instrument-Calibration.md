@@ -1,5 +1,15 @@
 ### Aligning the Polarizer in the ELL14
 
+### Calibration and Lab Setting Assumptions
+
+When calibrating ULTRASIP in a lab setting, we make a number of assumptions:
+* The irradiance on every pixel is equivalent, the source used is uniform and Lambertian
+* The reference linear polarizer used has a diattenuation equal to 1, the light transmitted is linearly polarized
+* The light entering the reference polarizer is unpolarized
+* For some applications, it is assumed that the source is monochromatic (390 nm)
+
+These assumptions are important because they allow for the average of the image to be taken across the entire field of view, something that every calibration script relies on.
+
 The polarizer in the ELL14 is not guaranteed to be perfected level with our definition of zero degrees.  As a result, an offset must be added to the ELL14 motor.  However, due to the nature of the problem, alignment has to be done in a laboratory setting with a source of linearly polarized light aligned with the desired reference zero.  `AlignUV.m` and `Calibrate.m` then find the angular offset needed to properly align the ELL14.  They each use a different method:
 
 * `AlignUV.m` takes n number of stokes images, processes said images, calculates the AoLP of the 100% linearly polarized incident light, and finds the mean.  By knowing the AoLP, the code then knows how far off the reference home is for the ELL14 and adjusts by that amount.  Best practice is to perform more than five measurements, totaling 20 images and five AoLP calculations.  Note that this code changes the home position of the ELL14 automatically.
