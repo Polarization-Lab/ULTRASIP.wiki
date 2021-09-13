@@ -18,4 +18,6 @@ Images are considered over-exposed when any one pixel has a value of 65535 count
 
 ### MATLAB says it can’t access the same port/object that it is already accessing
 
-Usually this error appears when re-initializing and is because the instrument motor or camera wasn’t cleared.  The most efficient way to fix this error is to just restart MATLAB and re-initialize.  
+Usually this error appears when re-initializing and is because the instrument motor or camera wasn’t cleared.  The most efficient way to fix this error is to just restart MATLAB and re-initialize.
+
+### Property value can not be set below the minimum value constraint. See PROPINFO(OBJ,'PROPERTY').)
