@@ -7,7 +7,7 @@ If the setup meets the criteria in “Instrument Calibration”, then the follow
 
 ### Polishing Marks
 
-The ImagEM13 camera sensor has polishing marks that interfere with image quality for narrowband sources.  To circumvent this issue, the variance of these marks in the frequency domain is minimized.  Running this correction also reduces the image array size from 512x512 to 232x375 **_(double check)_**.  Before and after correction example: 
+The ImagEM13 camera sensor has polishing marks that interfere with image quality for narrowband sources.  To circumvent this issue, the variance of these marks in the frequency domain is minimized.  Running this correction also reduces the image array size from 512x512 to 232x375 **_(double-check)_**.  Before and after correction example: 
 
 <Put images here>
 
@@ -37,3 +37,13 @@ The normalized Stokes parameters are then used to calculate the angle of linear 
 Again, these only apply for the linear polarized flux since ULTRASIP cannot measure the flux of circularly polarized light.  Example of AoLP and DoLP images:
 
 <insert image here>
+
+### Example: DoLP and AoLP versus reference angle plots, S1 vs S2 plot
+
+Assuming lab conditions, every pixel will have the same (or similar) value, meaning every image taken in these conditions can be treated as a point on a graph.  To account for noise, the point is found by taking the average over the entire field of view of the image.  AoLP and DoLP plots:
+<p align="center">
+<img src="https://github.com/Polarization-Lab/ULTRASIP/blob/main/wiki_images/DOLP%20AOLP%20Plot%20100p.PNG" width=1000>
+
+S1 vs S2 plot:
+
+<ofijweiofjeo>
