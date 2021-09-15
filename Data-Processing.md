@@ -38,12 +38,12 @@ Again, these only apply for the linear polarized flux since ULTRASIP cannot meas
 
 <insert image here>
 
-### Example: DoLP and AoLP versus reference angle plots, S1 vs S2 plot
+### Example: DoLP and AoLP versus reference angle plots, S2 vs S1 plot
 
 Assuming lab conditions, every pixel will have the same (or similar) value, meaning every image taken in these conditions can be treated as a point on a graph.  To account for noise, the point is found by taking the average over the entire field of view of the image.  AoLP and DoLP plots:
 <p align="center">
 <img src="https://github.com/Polarization-Lab/ULTRASIP/blob/main/wiki_images/DOLP%20AOLP%20Plot%20100p.PNG" width=1000>
 
-S1 vs S2 plot:
+S2 vs S1 plot:
 
 <ofijweiofjeo>
