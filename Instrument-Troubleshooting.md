@@ -36,8 +36,6 @@ The camera object must be started before it can take a measurement.  When captur
 
 For applications where the camera settings do not change, it is wisest to manually start the camera at the beginning of the script using `start(vid)` so that the image capture function can skip the start and stop phase of taking data.  To stop the camera, use the command `stop(vid)` when done taking data.
 
-Keep in mind that the camera object settings cannot be changed once started.  This shouldn’t be a problem for most applications unless running the script `ExposureTest.m` or any other script where the camera settings are modified in any way.
-
 ### DoLP is not (or not close enough to) 100% when it should be
 
 There are many problems to consider when the DoLP is lower than expected.  However these are the most common:
