@@ -22,7 +22,18 @@ Although `AlignUV.m` is faster and more immune to noise than `Calibrate.m`, `Cal
 
 ### Setting Exposure Time
 
-The ImagEM13 camera does not automatically set the proper exposure time for images and therefore has to be set manually.  For the time being, this is done in a laboratory environment with 100% linearly polarized light.  `ExposureTime.m` takes images with varying exposure times with the ELL14 at 0 degrees, averages over the whole FOV and plots the average counts versus exposure time.  In addition, the script repeats this process with the ELL14 rotated 90 degrees.  One thing to note is that the data at 90 degrees should be perfectly linear with a shallow slope compared to the data for 0 degrees if the ELL14 is properly aligned.
+The ImagEM13 camera does not automatically set the proper exposure time for images and therefore has to be set manually.  For the time being, this is done in a laboratory environment with 100% linearly polarized light.  There are two scripts that can be used to find a proper exposure time.
+
+`FindExposure.m` looks for the linear region in the counts versus exposure time dataset.  The bounds of this region as well as the desired camera counts are user defined in the first few lines of the script.  When the script is run, it will first prompt the user to guess the exposure time.  The camera measures the counts and will follow one of three conditions:
+1. The counts are below the user defined lower bound, in which case the exposure time is incrementally increased until the counts fall within the linear region
+2. The counts are above the user defined upper bound, in which case the exposure time is incrementally decreased until the counts fall within the linear region
+3. The counts fall within the linear region, in which case the program moves onto the next step.
+
+Once the code finds one point in the linear region, it increments the exposure time by some amount in some direction to find a second.  Since this region is approximately linear, the code forms a linear equation out of these two points and uses this approximation to estimate a good exposure time to get close to the desired counts.  To verify results, the code takes a snapshot with this new exposure time and outputs the image for visual inspection:
+<p align=“center”>
+<img src=“” width=400>
+
+`ExposureTime.m` takes images with varying exposure times with the ELL14 at 0 degrees, averages over the whole FOV and plots the average counts versus exposure time.  In addition, the script repeats this process with the ELL14 rotated 90 degrees.  One thing to note is that the data at 90 degrees should be perfectly linear with a shallow slope compared to the data for 0 degrees if the ELL14 is properly aligned.
 
 Also note that the curve will take a different shape depending on the specular distribution of the source.  A narrowband source (left) versus a broadband source (right):
 <p align="center">
@@ -30,4 +41,4 @@ Also note that the curve will take a different shape depending on the specular d
 
 To ensure that the data follows our assumptions, the average counts for any ELL14 position must be in the linear region of the appropriate graph.
 
-Since the exposure is constantly changing in this script, the camera is started and stopped every time data is taken, meaning this process is quite lengthy.  In the future, this process will be streamlined and modified to work in sunlight and non-uniform sources.
+`ExposureTest.m` is intended for use in troubleshooting as a backup to `FindExposure.m`.  `FindExposure.m` is much faster than `ExposureTest.m` and is intended for actual instrument calibration.
