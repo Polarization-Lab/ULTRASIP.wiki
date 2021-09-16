@@ -14,7 +14,7 @@ It is also recommended to use if statements to check if the camera fan is on bef
 
 If the fan was on the entire time given by the fan indicator on the camera, then an addition cooling method is needed.
 
-### Flickering light source when there shouldn't be one
+### Inconsistent light source in lab setting
 
 Run `Record.m`.  This script plots the average camera counts versus the elapsed time.  A temporally consistent source will have a relatively flat plot.  It may fluctuate between +/- 2000 counts due to the inherent noise of the camera.
 <p align="center">
