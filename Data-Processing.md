@@ -7,7 +7,7 @@ If the setup meets the criteria in “Instrument Calibration”, then the follow
 
 ### Polishing Marks
 
-The ImagEM13 camera sensor has polishing marks that interfere with image quality for narrowband sources.  To circumvent this issue, the variance of these marks in the frequency domain is minimized.  Running this correction also reduces the image array size from 512x512 to 232x375 **_(double-check)_**.  Before and after correction example: 
+The ImagEM13 camera sensor has polishing marks that interfere with image quality for narrowband sources.  To circumvent this issue, the variance of these marks in the frequency domain is minimized.  Running this correction also reduces the image array size from 512x512 to 323x275.  Before and after correction example: 
 
 <Put images here>
 
@@ -44,6 +44,6 @@ Assuming lab conditions, every pixel will have the same (or similar) value, mean
 <p align="center">
 <img src="https://github.com/Polarization-Lab/ULTRASIP/blob/main/wiki_images/DOLP%20AOLP%20Plot%20100p.PNG" width=1000>
 
-S2 vs S1 plot:
+Sometimes, it may be more useful to look at data by plotting S2 vs S1.  Example S2 vs S1 plot:
 
 <ofijweiofjeo>
