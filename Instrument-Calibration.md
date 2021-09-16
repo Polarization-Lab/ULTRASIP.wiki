@@ -24,12 +24,12 @@ Although `AlignUV.m` is faster and more immune to noise than `Calibrate.m`, `Cal
 
 The ImagEM13 camera does not automatically set the proper exposure time for images and therefore has to be set manually.  For the time being, this is done in a laboratory environment with 100% linearly polarized light.  There are two scripts that can be used to find a proper exposure time.
 
-`FindExposure.m` looks for the linear region in the counts versus exposure time dataset.  The bounds of this region as well as the desired camera counts are user defined in the first few lines of the script.  When the script is run, it will first prompt the user to guess the exposure time.  The camera measures the counts and will follow one of three conditions:
+`FindExposure.m` looks for the linear region in the counts versus exposure time dataset.  The bounds of this region as well as the desired camera counts are user defined in the first few lines of the script.  When the script is run, it will first prompt the user to guess the exposure time.  The camera finds the max counts which will fall into one of three conditions:
 1. The counts are below the user defined lower bound, in which case the exposure time is incrementally increased until the counts fall within the linear region
 2. The counts are above the user defined upper bound, in which case the exposure time is incrementally decreased until the counts fall within the linear region
 3. The counts fall within the linear region, in which case the program moves onto the next step.
 
-Once the code finds one point in the linear region, it increments the exposure time by some amount in some direction to find a second.  Since this region is approximately linear, the code forms a linear equation out of these two points and uses this approximation to estimate a good exposure time to get close to the desired counts.  To verify results, the code takes a snapshot with this new exposure time and outputs the image for visual inspection:
+Once the code finds one point in the linear region, it increments the exposure time by some amount in some direction to find a second.  Since this region is approximately linear, the code forms a linear equation out of these two points and uses this approximation to estimate a good exposure time to get close to the desired counts.  To verify results, the code takes a snapshot with this new exposure time and outputs the image for visual inspection.  In this example, desired counts was set to 45000 counts:
 <p align=“center”>
 <img src=“” width=400>
 
