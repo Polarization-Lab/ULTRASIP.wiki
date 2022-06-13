@@ -6,7 +6,7 @@ Instrument
 * [UV Polarimeter](https://github.com/Polarization-Lab/ULTRASIP/wiki/Instrument:-ULTRASIP)
 * [Instrument Operation](https://github.com/Polarization-Lab/ULTRASIP/wiki/Instrument-Operation)
 * [Instrument Calibration](https://github.com/Polarization-Lab/ULTRASIP/wiki/Instrument-Calibration)
-* [Instrument Calibration](https://github.com/Polarization-Lab/ULTRASIP/wiki/Instrument-Troubleshooting)
+* [Instrument Troubleshooting](https://github.com/Polarization-Lab/ULTRASIP/wiki/Instrument-Troubleshooting)
 * [Rotation Motor Documentation](https://github.com/Polarization-Lab/ULTRASIP/wiki/ELL14-Documentation)
 
 Data Processing 
