@@ -2,7 +2,9 @@ ULTRASIP is an Ultraviolet Stokes Imaging Polarimeter developed by the Polarizat
 
 Team: 
 PI- [Dr. Meredith Kupinski](https://wp.optics.arizona.edu/kupinski/)
+
 Ph.D. Graduate Student- [Clarissa M. DeLeon](https://www.linkedin.com/in/cmde/)
+
 Collaborators- [Dr. Olga V. Kalashnikova](https://science.jpl.nasa.gov/people/kalashnikova/), [Mr. Michael Garay](https://science.jpl.nasa.gov/people/garay/), [Dr. Reed Espinosa](https://science.gsfc.nasa.gov/sed/bio/william.r.espinosa)
 
 Alumni- [Mr. James Heath](https://www.linkedin.com/in/james-heath-99197423/)
