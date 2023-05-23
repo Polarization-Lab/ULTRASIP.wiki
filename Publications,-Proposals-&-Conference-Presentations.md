@@ -6,3 +6,6 @@
 
 [2022 Advancement of Polarimetric Observations Conference ](https://github.com/Polarization-Lab/ULTRASIP/files/9301625/DeLeon_Clarissa_WednesdayAM_ORAL.pptx.pptx)
 
+[2023 GRASP Workshop and Summer School](https://github.com/Polarization-Lab/ULTRASIP/files/11539729/DeLeon_GRASPWorkshopPoster.pdf)
+
+
